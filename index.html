@@ -164,6 +164,39 @@
   }
   .chip strong { color: var(--gold-deep); font-weight: 700; }
 
+  /* Leadership portrait band */
+  .leadership-portraits { padding: 56px 0 48px; background: var(--white); }
+  .leadership-portraits .section-head { text-align: center; margin-bottom: 28px; }
+  .portrait-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .portrait-card {
+    margin: 12px;
+    max-width: 350px;
+    text-align: center;
+  }
+  .portrait-card img {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--ivory-soft);
+    display: block;
+  }
+  .portrait-card figcaption {
+    margin-top: 12px;
+    color: var(--navy);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .portrait-card figcaption strong { color: var(--gold-deep); font-weight: 700; }
+  .portrait-card figcaption span { color: var(--ink-soft); font-size: 13px; }
+
   /* Sections */
   section { padding: 84px 0; }
   section.alt { background: var(--ivory-soft); border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); }
@@ -585,6 +618,26 @@
         <div class="n">2</div>
         <div class="l">Office Cities</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="leadership-portraits" aria-labelledby="leadership-portraits-h">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">About Peterson, Berk &amp; Cross</div>
+      <h2 id="leadership-portraits-h">The partners running the firm</h2>
+      <p>Managing Partner Amy M. Risseeuw and Partner Stacy J. Schlemmer lead an eight-attorney roster across Green Bay and Appleton.</p>
+    </div>
+    <div class="portrait-row">
+      <figure class="portrait-card">
+        <img src="img/amy-risseeuw.png" alt="Amy M. Risseeuw, Managing Partner, Peterson, Berk &amp; Cross, S.C." width="273" height="280" loading="lazy">
+        <figcaption><strong>Amy M. Risseeuw</strong><br><span>Managing Partner &middot; Personal Injury</span></figcaption>
+      </figure>
+      <figure class="portrait-card">
+        <img src="img/stacy-schlemmer.png" alt="Stacy J. Schlemmer, Partner, Peterson, Berk &amp; Cross, S.C." width="273" height="280" loading="lazy">
+        <figcaption><strong>Stacy J. Schlemmer</strong><br><span>Partner &middot; Family Law</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
