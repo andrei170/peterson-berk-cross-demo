@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peterson, Berk &amp; Cross &middot; Two Cities, Four Practice Areas, Woman-Led</title>
+<meta name="description" content="Peterson, Berk &amp; Cross, S.C. operates from Green Bay and Appleton with a woman-led management team and eight active attorneys covering personal injury, family law, divorce, and estate planning across Northeast Wisconsin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f2547;
+    --navy-deep: #0a1b35;
+    --navy-soft: #1d3563;
+    --gold: #c9a44c;
+    --gold-deep: #a8862f;
+    --ivory: #f7f2e7;
+    --ivory-soft: #fbf8f0;
+    --ink: #1a1d24;
+    --ink-soft: #41464f;
+    --line: #d9d2bf;
+    --line-soft: #ece6d2;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, sans-serif;
+    background: var(--ivory);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--gold-deep); text-decoration: none; }
+  a:hover { color: var(--navy); text-decoration: underline; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* Header */
+  header.site {
+    background: var(--navy);
+    color: var(--ivory);
+    padding: 18px 0;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  header.site .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: 0.3px;
+    color: var(--ivory);
+  }
+  .brand span { color: var(--gold); }
+  nav.primary ul {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+  nav.primary a {
+    color: var(--ivory);
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+  }
+  nav.primary a:hover { color: var(--gold); text-decoration: none; }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 55%, var(--navy-soft) 100%);
+    color: var(--ivory);
+    padding: 96px 0 84px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 85% 15%, rgba(201, 164, 76, 0.18), transparent 55%);
+    pointer-events: none;
+  }
+  .hero .wrap { position: relative; z-index: 1; }
+  .eyebrow {
+    display: inline-block;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 2.2px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.12;
+    font-weight: 800;
+    margin-bottom: 22px;
+    max-width: 920px;
+  }
+  .hero h1 .accent { color: var(--gold); }
+  .hero .lede {
+    font-size: 18px;
+    color: rgba(247, 242, 231, 0.86);
+    max-width: 760px;
+    margin-bottom: 38px;
+  }
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 760px;
+    margin-top: 12px;
+  }
+  .stat {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(201, 164, 76, 0.35);
+    border-radius: 10px;
+    padding: 22px 18px;
+    text-align: left;
+  }
+  .stat .n {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat .l {
+    font-size: 13px;
+    color: rgba(247, 242, 231, 0.78);
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+  }
+
+  /* Trust band */
+  .trust {
+    background: var(--ivory-soft);
+    border-bottom: 1px solid var(--line-soft);
+    padding: 22px 0;
+  }
+  .chips {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .chip {
+    background: var(--white);
+    border: 1px solid var(--line);
+    color: var(--navy);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .chip strong { color: var(--gold-deep); font-weight: 700; }
+
+  /* Sections */
+  section { padding: 84px 0; }
+  section.alt { background: var(--ivory-soft); border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); }
+  .section-head { max-width: 760px; margin-bottom: 44px; }
+  .section-head .kicker {
+    color: var(--gold-deep);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+  }
+  .section-head h2 {
+    font-size: clamp(28px, 3.6vw, 38px);
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.18;
+    margin-bottom: 14px;
+  }
+  .section-head p { color: var(--ink-soft); font-size: 16px; }
+
+  /* Leadership */
+  .lead-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .lead-grid p {
+    color: var(--ink-soft);
+    margin-bottom: 16px;
+    font-size: 15.5px;
+  }
+  .lead-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 28px;
+  }
+  .lead-card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .lead-card .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 12px 0;
+    border-bottom: 1px dashed var(--line-soft);
+    font-size: 14.5px;
+  }
+  .lead-card .row:last-child { border-bottom: none; }
+  .lead-card .row .name { color: var(--navy); font-weight: 600; }
+  .lead-card .row .role { color: var(--ink-soft); font-size: 13px; }
+
+  /* Attorneys grid */
+  .attorney-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+  .attorney {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 22px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .attorney:hover { border-color: var(--gold); transform: translateY(-2px); }
+  .attorney .badge {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+  .attorney .badge.muted { background: var(--ivory); color: var(--navy); border: 1px solid var(--line); }
+  .attorney h3 {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 6px;
+  }
+  .attorney .title {
+    color: var(--ink-soft);
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+  .attorney .email {
+    font-size: 13px;
+    color: var(--gold-deep);
+    word-break: break-all;
+  }
+
+  /* Practice areas */
+  .practice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+  .practice {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 32px;
+  }
+  .practice h3 {
+    color: var(--navy);
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .practice .sub {
+    color: var(--ink-soft);
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .practice ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 18px;
+  }
+  .practice ul li {
+    font-size: 14px;
+    color: var(--ink);
+    padding-left: 14px;
+    position: relative;
+  }
+  .practice ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+
+  /* Locations */
+  .location-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+  .location {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 32px;
+    position: relative;
+  }
+  .location .city {
+    color: var(--gold-deep);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+  }
+  .location h3 {
+    color: var(--navy);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  .location address {
+    font-style: normal;
+    color: var(--ink-soft);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+  .location .phone {
+    display: inline-block;
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 18px;
+    border-top: 1px solid var(--line-soft);
+    padding-top: 14px;
+    width: 100%;
+  }
+
+  /* Audit table */
+  .audit-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 14.5px;
+  }
+  .audit-table th, .audit-table td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .audit-table th {
+    background: var(--navy);
+    color: var(--ivory);
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+  }
+  .audit-table tr:last-child td { border-bottom: none; }
+  .audit-table .score-bad {
+    color: #a72020;
+    font-weight: 700;
+  }
+  .audit-table .query { color: var(--navy); font-weight: 500; }
+
+  /* Build list */
+  .build-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+  .build-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 24px 26px;
+  }
+  .build-card .num {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gold-deep);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  .build-card h4 {
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .build-card p {
+    color: var(--ink-soft);
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+
+  /* Why now */
+  .why-prose p {
+    color: var(--ink-soft);
+    font-size: 16px;
+    margin-bottom: 18px;
+    max-width: 820px;
+  }
+  .why-prose p:last-child { margin-bottom: 0; }
+
+  /* FAQ */
+  .faq-item {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 22px 26px;
+    margin-bottom: 14px;
+  }
+  .faq-item h4 {
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .faq-item p {
+    color: var(--ink-soft);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  /* CTA */
+  .cta-band {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color: var(--ivory);
+    padding: 72px 0;
+    text-align: center;
+  }
+  .cta-band h2 {
+    color: var(--ivory);
+    font-size: clamp(26px, 3.4vw, 34px);
+    font-weight: 700;
+    margin-bottom: 14px;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .cta-band h2 .accent { color: var(--gold); }
+  .cta-band p {
+    color: rgba(247, 242, 231, 0.84);
+    font-size: 16.5px;
+    max-width: 660px;
+    margin: 0 auto 28px;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.4px;
+    padding: 16px 36px;
+    border-radius: 6px;
+    border: 2px solid var(--gold);
+    transition: background 0.2s, color 0.2s;
+  }
+  .btn:hover {
+    background: transparent;
+    color: var(--gold);
+    text-decoration: none;
+  }
+  .btn.outline {
+    background: transparent;
+    color: var(--ivory);
+    border-color: var(--ivory);
+    margin-left: 10px;
+  }
+  .btn.outline:hover { background: var(--ivory); color: var(--navy); }
+
+  /* Footer */
+  footer.site {
+    background: var(--navy-deep);
+    color: rgba(247, 242, 231, 0.7);
+    padding: 56px 0 36px;
+    font-size: 13.5px;
+  }
+  footer.site .row-foot {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 36px;
+    margin-bottom: 32px;
+  }
+  footer.site h5 {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  footer.site p, footer.site li { font-size: 13px; line-height: 1.7; }
+  footer.site ul { list-style: none; }
+  footer.site a { color: var(--gold); }
+  footer.site a:hover { color: var(--ivory); }
+  .disclaimer {
+    border-top: 1px solid rgba(201, 164, 76, 0.2);
+    padding-top: 22px;
+    font-size: 12px;
+    color: rgba(247, 242, 231, 0.55);
+    line-height: 1.65;
+  }
+  .sign-off {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 12px;
+    color: rgba(247, 242, 231, 0.45);
+  }
+  .sign-off a { color: rgba(201, 164, 76, 0.85); }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .attorney-grid { grid-template-columns: repeat(2, 1fr); }
+    .practice-grid, .location-grid, .build-grid, .lead-grid { grid-template-columns: 1fr; }
+    .lead-grid { gap: 28px; }
+    footer.site .row-foot { grid-template-columns: 1fr; }
+    nav.primary ul { gap: 14px; }
+    .stat-row { grid-template-columns: 1fr; }
+    section { padding: 64px 0; }
+    .hero { padding: 72px 0 60px; }
+    .practice ul { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">Peterson, Berk &amp; Cross<span>, S.C.</span></div>
+    <nav class="primary" aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#attorneys">Attorneys</a></li>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#locations">Locations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Northeast Wisconsin &middot; Green Bay + Appleton</div>
+    <h1>Two cities. Four practice areas. <span class="accent">A woman-led management team</span> that runs all of it.</h1>
+    <p class="lede">Peterson, Berk &amp; Cross, S.C. is a Northeast Wisconsin law firm with offices in Green Bay and Appleton. Managing Partner Amy M. Risseeuw and Partner Stacy J. Schlemmer lead an eight-attorney roster covering personal injury, family law, divorce, and estate planning.</p>
+    <div class="stat-row" role="list">
+      <div class="stat" role="listitem">
+        <div class="n">8</div>
+        <div class="l">Active Attorneys</div>
+      </div>
+      <div class="stat" role="listitem">
+        <div class="n">4</div>
+        <div class="l">Practice Areas</div>
+      </div>
+      <div class="stat" role="listitem">
+        <div class="n">2</div>
+        <div class="l">Office Cities</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="chips">
+      <span class="chip"><strong>Woman-led management</strong></span>
+      <span class="chip">Managing Partner Amy Risseeuw</span>
+      <span class="chip">Partner Stacy Schlemmer</span>
+      <span class="chip">Two offices &middot; Green Bay + Appleton</span>
+      <span class="chip">Four practice areas</span>
+      <span class="chip">pbclaw.com</span>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Leadership</div>
+      <h2>Woman-led management at a multi-office Northeast Wisconsin firm</h2>
+      <p>The current generation runs the firm. The founding generation set the foundation.</p>
+    </div>
+
+    <div class="lead-grid">
+      <div class="why-prose">
+        <p>Peterson, Berk &amp; Cross is led day-to-day by Amy M. Risseeuw, Managing Partner, with Stacy J. Schlemmer as Partner. Two women run a firm that spans two cities and four core practice areas, supported by a roster of six additional attorneys serving clients across Northeast Wisconsin.</p>
+        <p>John C. Peterson and Daniel R. Cross are retired founding partners. Their names remain on the door because the firm they helped build is still standing, still operating from two offices, and still organized around the work that brought clients in the first place: serious injuries, family transitions, divorce, and estate planning.</p>
+        <p>The handoff from a founding generation to a working generation is not a marketing line at Peterson, Berk &amp; Cross. It is a fact you can see on the masthead. Risseeuw and Schlemmer carry the title responsibility. Berk, Shanley, Vargas, Lucareli, Zimmerman, and DeLain carry the caseload alongside them.</p>
+        <p>That structure matters when a prospective client is choosing counsel. A woman-led management team running an eight-attorney firm across Green Bay and Appleton is not the typical Northeast Wisconsin profile. It is also not advertised the way it could be.</p>
+      </div>
+      <aside class="lead-card">
+        <h3>Management team</h3>
+        <div class="row">
+          <div>
+            <div class="name">Amy M. Risseeuw</div>
+            <div class="role">Managing Partner</div>
+          </div>
+          <div><a href="#contact">Contact</a></div>
+        </div>
+        <div class="row">
+          <div>
+            <div class="name">Stacy J. Schlemmer</div>
+            <div class="role">Partner</div>
+          </div>
+          <div><a href="#contact">Contact</a></div>
+        </div>
+        <div class="row">
+          <div>
+            <div class="name">John C. Peterson</div>
+            <div class="role">Founding Partner, Retired</div>
+          </div>
+          <div class="role">Of counsel history</div>
+        </div>
+        <div class="row">
+          <div>
+            <div class="name">Daniel R. Cross</div>
+            <div class="role">Founding Partner, Retired</div>
+          </div>
+          <div class="role">Of counsel history</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="attorneys" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">The Roster</div>
+      <h2>Eight active attorneys across Green Bay and Appleton</h2>
+      <p>Two partners at the top. Six attorneys carrying the practice areas. Each reachable directly by email.</p>
+    </div>
+
+    <div class="attorney-grid">
+      <article class="attorney">
+        <span class="badge">Managing Partner</span>
+        <h3>Amy M. Risseeuw</h3>
+        <div class="title">Managing Partner</div>
+        <div class="email">arisseeuw@pbclaw.com</div>
+      </article>
+
+      <article class="attorney">
+        <span class="badge">Partner</span>
+        <h3>Stacy J. Schlemmer</h3>
+        <div class="title">Partner</div>
+        <div class="email">sschlemmer@pbclaw.com</div>
+      </article>
+
+      <article class="attorney">
+        <span class="badge muted">Attorney</span>
+        <h3>Avram D. Berk</h3>
+        <div class="title">Attorney at Law</div>
+        <div class="email">aberk@pbclaw.com</div>
+      </article>
+
+      <article class="attorney">
+        <span class="badge muted">Attorney</span>
+        <h3>Devin C. Shanley</h3>
+        <div class="title">Attorney at Law</div>
+        <div class="email">dshanley@pbclaw.com</div>
+      </article>
+
+      <article class="attorney">
+        <span class="badge muted">Attorney</span>
+        <h3>Brian G. Vargas</h3>
+        <div class="title">Attorney at Law</div>
+        <div class="email">bvargas@pbclaw.com</div>
+      </article>
+
+      <article class="attorney">
+        <span class="badge muted">Attorney</span>
+        <h3>Ben L. Lucareli</h3>
+        <div class="title">Attorney at Law</div>
+        <div class="email">blucareli@pbclaw.com</div>
+      </article>
+
+      <article class="attorney">
+        <span class="badge muted">Attorney</span>
+        <h3>Mackenna T. Zimmerman</h3>
+        <div class="title">Attorney at Law</div>
+        <div class="email">mzimmerman@pbclaw.com</div>
+      </article>
+
+      <article class="attorney">
+        <span class="badge muted">Attorney</span>
+        <h3>Carissa N. DeLain</h3>
+        <div class="title">Attorney at Law</div>
+        <div class="email">cdelain@pbclaw.com</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="practice">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Practice Areas</div>
+      <h2>Four practice areas, served across both offices</h2>
+      <p>Personal injury, family law, divorce and legal separation, and estate planning. Each area covered by attorneys on the active roster.</p>
+    </div>
+
+    <div class="practice-grid">
+      <article class="practice">
+        <h3>Personal Injury</h3>
+        <div class="sub">Serious injury and wrongful death matters across Northeast Wisconsin.</div>
+        <ul>
+          <li>Auto accidents</li>
+          <li>Truck accidents</li>
+          <li>Construction injuries</li>
+          <li>Cycling and pedestrian</li>
+          <li>Nursing home cases</li>
+          <li>Premises liability</li>
+          <li>Wrongful death</li>
+          <li>Catastrophic injury</li>
+        </ul>
+      </article>
+
+      <article class="practice">
+        <h3>Family Law</h3>
+        <div class="sub">Custody, support, paternity, prenuptial agreements, and domestic violence restraining orders.</div>
+        <ul>
+          <li>Child custody</li>
+          <li>Child support</li>
+          <li>Paternity</li>
+          <li>Prenuptial agreements</li>
+          <li>Postnuptial agreements</li>
+          <li>DV restraining orders</li>
+          <li>Placement modifications</li>
+          <li>Family mediation matters</li>
+        </ul>
+      </article>
+
+      <article class="practice">
+        <h3>Divorce &amp; Legal Separation</h3>
+        <div class="sub">Property division, spousal maintenance, and full-scope divorce or legal separation.</div>
+        <ul>
+          <li>Property division</li>
+          <li>Spousal maintenance</li>
+          <li>Legal separation</li>
+          <li>Contested divorce</li>
+          <li>Uncontested divorce</li>
+          <li>Business asset division</li>
+          <li>Retirement asset division</li>
+          <li>Post-decree modifications</li>
+        </ul>
+      </article>
+
+      <article class="practice">
+        <h3>Estate Planning</h3>
+        <div class="sub">Wills, trusts, probate, powers of attorney, guardianship, and elder law matters.</div>
+        <ul>
+          <li>Wills</li>
+          <li>Revocable trusts</li>
+          <li>Probate administration</li>
+          <li>Powers of attorney</li>
+          <li>Healthcare directives</li>
+          <li>Guardianship</li>
+          <li>Elder law</li>
+          <li>Estate settlement</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="locations" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Locations</div>
+      <h2>Two offices, one phone line</h2>
+      <p>Green Bay and Appleton. One firm-wide phone number reaches both.</p>
+    </div>
+
+    <div class="location-grid">
+      <article class="location">
+        <div class="city">Green Bay Office</div>
+        <h3>2071 Central Drive, Suite A100</h3>
+        <address>
+          Peterson, Berk &amp; Cross, S.C.<br>
+          2071 Central Drive, Suite A100<br>
+          Green Bay, WI 54311
+        </address>
+        <div class="phone">(920) 831-0300</div>
+      </article>
+
+      <article class="location">
+        <div class="city">Appleton Office</div>
+        <h3>2400 S. Kensington Drive, Ste 100</h3>
+        <address>
+          Peterson, Berk &amp; Cross, S.C.<br>
+          2400 S. Kensington Drive, Ste 100<br>
+          Appleton, WI 54915
+        </address>
+        <div class="phone">(920) 831-0300</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="audit">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">AEO Audit</div>
+      <h2>Five queries a prospective client types &middot; zero citations</h2>
+      <p>We ran the questions a person actually asks before they pick a Northeast Wisconsin firm. Peterson, Berk &amp; Cross was not surfaced in any of them.</p>
+    </div>
+
+    <table class="audit-table" role="table" aria-label="AEO query audit">
+      <thead>
+        <tr>
+          <th>Query</th>
+          <th>AEO Citations for PBC</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="query">woman-led law firm Green Bay</td>
+          <td>0 of 5</td>
+          <td class="score-bad">Not cited</td>
+        </tr>
+        <tr>
+          <td class="query">family law attorney Appleton</td>
+          <td>0 of 5</td>
+          <td class="score-bad">Not cited</td>
+        </tr>
+        <tr>
+          <td class="query">personal injury attorney NE Wisconsin</td>
+          <td>0 of 5</td>
+          <td class="score-bad">Not cited</td>
+        </tr>
+        <tr>
+          <td class="query">estate planning attorney Green Bay</td>
+          <td>0 of 5</td>
+          <td class="score-bad">Not cited</td>
+        </tr>
+        <tr>
+          <td class="query">divorce attorney Fox Valley</td>
+          <td>0 of 5</td>
+          <td class="score-bad">Not cited</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="build">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">What We'd Build</div>
+      <h2>A leadership-story site, eight attorney pages, and four practice funnels</h2>
+      <p>The work below is organized to capture the queries above and to put Risseeuw + Schlemmer at the front of the firm's public story.</p>
+    </div>
+
+    <div class="build-grid">
+      <article class="build-card">
+        <div class="num">01</div>
+        <h4>Leadership story page</h4>
+        <p>A dedicated page that tells the woman-led management story in long form. Risseeuw and Schlemmer at the top, the eight-attorney roster framed as the working firm, the retired founding partners contextualized as origin rather than active leadership.</p>
+      </article>
+
+      <article class="build-card">
+        <div class="num">02</div>
+        <h4>Per-attorney schema (8 attorneys)</h4>
+        <p>Person + Attorney structured data for all eight active attorneys. Names, roles, office assignments, practice areas, contact emails. Eight machine-readable bios behind eight human-readable bios.</p>
+      </article>
+
+      <article class="build-card">
+        <div class="num">03</div>
+        <h4>Dual LocalBusiness markup</h4>
+        <p>Two LegalService/LocalBusiness entities (Green Bay + Appleton), each with its own address, phone, and area-served data. One firm, two locations, both visible to local search and AI answer engines.</p>
+      </article>
+
+      <article class="build-card">
+        <div class="num">04</div>
+        <h4>Practice-area funnels</h4>
+        <p>Four practice pages built as conversion funnels: Personal Injury, Family Law, Divorce + Legal Separation, and Estate Planning. Each maps the seven to eight sub-areas already handled in-house to the queries a prospective client types.</p>
+      </article>
+
+      <article class="build-card">
+        <div class="num">05</div>
+        <h4>Two-office contact architecture</h4>
+        <p>Clear routing between Green Bay and Appleton so that a Fox Valley search lands in Appleton and a Brown County search lands in Green Bay, with the firm-wide (920) 831-0300 line as a unifying fallback.</p>
+      </article>
+
+      <article class="build-card">
+        <div class="num">06</div>
+        <h4>Direct-to-attorney contact paths</h4>
+        <p>Every active attorney reachable by an email that already follows a clean pattern (first-initial + last-name @pbclaw.com). The site simply needs to surface those paths and make them clickable.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Why Now</div>
+      <h2>A clear leadership story sitting behind a quiet website</h2>
+    </div>
+
+    <div class="why-prose">
+      <p>Northeast Wisconsin has many capable law firms. Very few of them are run by a Managing Partner and a Partner who are both women. Peterson, Berk &amp; Cross is one of those few. That is a real, verifiable fact about the firm. It is also a fact that is not currently doing any of the lifting it could be doing for the firm's growth.</p>
+      <p>Prospective clients searching for a family law attorney in Appleton, a personal injury attorney in NE Wisconsin, or an estate planning attorney in Green Bay are arriving at AI answer engines first, then at local search, then at the firm websites themselves. At each step, Peterson, Berk &amp; Cross is being filtered out of the comparison set because the leadership story and the practice depth are not present in the formats those systems read.</p>
+      <p>The audit table above is not a list of weaknesses. It is a list of demand that already exists, and a list of places where a firm running two offices, eight attorneys, and four practice areas under a woman-led management team should be the obvious answer.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2>Common questions</h2>
+    </div>
+
+    <div class="faq-item">
+      <h4>Who leads the firm?</h4>
+      <p>Amy M. Risseeuw is Managing Partner. Stacy J. Schlemmer is Partner. Together they lead the firm's management team. John C. Peterson and Daniel R. Cross are retired founding partners.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>What practice areas does the firm cover?</h4>
+      <p>Four practice areas: personal injury, family law, divorce and legal separation, and estate planning. Each area is covered by attorneys on the eight-attorney active roster.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>Which cities does the firm operate in?</h4>
+      <p>Two offices in Northeast Wisconsin. The Green Bay office is at 2071 Central Drive, Suite A100, 54311. The Appleton office is at 2400 S. Kensington Drive, Ste 100, 54915.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>How do I reach Amy Risseeuw or Stacy Schlemmer?</h4>
+      <p>Amy Risseeuw can be reached at arisseeuw@pbclaw.com. Stacy Schlemmer can be reached at sschlemmer@pbclaw.com. Both offices share the firm-wide phone number (920) 831-0300.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <div class="wrap">
+    <h2>Put a <span class="accent">woman-led management team</span> at the front of the firm's public story.</h2>
+    <p>Lead with Risseeuw and Schlemmer. Frame the eight-attorney roster. Surface the two offices. Capture the queries already being typed across Brown County and the Fox Valley.</p>
+    <a class="btn" href="#">Review the proposal</a>
+    <a class="btn outline" href="./">Back to overview</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="row-foot">
+      <div>
+        <h5>About this page</h5>
+        <p>This is a strategic concept prepared for Peterson, Berk &amp; Cross, S.C. It is not a legal advertisement issued by the firm and it has not been reviewed or approved by the firm. No attorney-client relationship is created by visiting this page.</p>
+      </div>
+      <div>
+        <h5>Green Bay</h5>
+        <ul>
+          <li>2071 Central Drive, Suite A100</li>
+          <li>Green Bay, WI 54311</li>
+          <li>(920) 831-0300</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Appleton</h5>
+        <ul>
+          <li>2400 S. Kensington Drive, Ste 100</li>
+          <li>Appleton, WI 54915</li>
+          <li>(920) 831-0300</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      Compliance notice. This page contains commercial content concerning legal services. It is a concept presentation and is not a communication issued by Peterson, Berk &amp; Cross, S.C. Communications about a lawyer's services in Wisconsin are regulated under Wisconsin Supreme Court Rules SCR 20:7.1 (Communications concerning a lawyer's services) and SCR 20:7.4 (Communication of fields of practice and specialization). No prior result, outcome, statistic, or testimonial is asserted on this page. No attorney is identified on this page as a certified specialist except where so designated under SCR 20:7.4(c). Hiring a lawyer is an important decision that should not be based solely on advertising or on summary information. Past results do not guarantee future outcomes.
+    </div>
+
+    <div class="sign-off">
+      Concept prepared by Andrei Givero &middot; <a href="https://andrei170.github.io/ag1/#services">andrei170.github.io/ag1/#services</a>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Peterson, Berk & Cross, S.C.",
+  "url": "https://www.pbclaw.com/",
+  "telephone": "+1-920-831-0300",
+  "description": "Peterson, Berk & Cross, S.C. is a Northeast Wisconsin law firm with offices in Green Bay and Appleton, led by a woman-led management team and covering personal injury, family law, divorce and legal separation, and estate planning.",
+  "areaServed": [
+    {"@type": "AdministrativeArea", "name": "Northeast Wisconsin"},
+    {"@type": "City", "name": "Green Bay"},
+    {"@type": "City", "name": "Appleton"},
+    {"@type": "AdministrativeArea", "name": "Fox Valley"},
+    {"@type": "AdministrativeArea", "name": "Brown County, Wisconsin"},
+    {"@type": "AdministrativeArea", "name": "Outagamie County, Wisconsin"}
+  ],
+  "knowsAbout": [
+    "Personal Injury Law",
+    "Family Law",
+    "Divorce Law",
+    "Legal Separation",
+    "Estate Planning",
+    "Probate Administration",
+    "Wills and Trusts",
+    "Child Custody",
+    "Child Support",
+    "Spousal Maintenance",
+    "Guardianship",
+    "Elder Law",
+    "Wrongful Death",
+    "Auto Accidents",
+    "Truck Accidents",
+    "Construction Injuries",
+    "Premises Liability",
+    "Nursing Home Cases"
+  ],
+  "employee": [
+    {"@type": "Person", "@id": "#amy-risseeuw"},
+    {"@type": "Person", "@id": "#stacy-schlemmer"},
+    {"@type": "Person", "@id": "#avram-berk"},
+    {"@type": "Person", "@id": "#devin-shanley"},
+    {"@type": "Person", "@id": "#brian-vargas"},
+    {"@type": "Person", "@id": "#ben-lucareli"},
+    {"@type": "Person", "@id": "#mackenna-zimmerman"},
+    {"@type": "Person", "@id": "#carissa-delain"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#amy-risseeuw",
+  "name": "Amy M. Risseeuw",
+  "jobTitle": "Managing Partner",
+  "email": "mailto:arisseeuw@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Personal Injury Law", "Family Law", "Estate Planning"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#stacy-schlemmer",
+  "name": "Stacy J. Schlemmer",
+  "jobTitle": "Partner",
+  "email": "mailto:sschlemmer@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Family Law", "Divorce", "Estate Planning"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#avram-berk",
+  "name": "Avram D. Berk",
+  "jobTitle": "Attorney at Law",
+  "email": "mailto:aberk@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Personal Injury Law", "Estate Planning"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#devin-shanley",
+  "name": "Devin C. Shanley",
+  "jobTitle": "Attorney at Law",
+  "email": "mailto:dshanley@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Personal Injury Law", "Family Law"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#brian-vargas",
+  "name": "Brian G. Vargas",
+  "jobTitle": "Attorney at Law",
+  "email": "mailto:bvargas@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Personal Injury Law", "Family Law", "Divorce"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#ben-lucareli",
+  "name": "Ben L. Lucareli",
+  "jobTitle": "Attorney at Law",
+  "email": "mailto:blucareli@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Personal Injury Law", "Estate Planning"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#mackenna-zimmerman",
+  "name": "Mackenna T. Zimmerman",
+  "jobTitle": "Attorney at Law",
+  "email": "mailto:mzimmerman@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Family Law", "Divorce"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "#carissa-delain",
+  "name": "Carissa N. DeLain",
+  "jobTitle": "Attorney at Law",
+  "email": "mailto:cdelain@pbclaw.com",
+  "worksFor": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "knowsAbout": ["Family Law", "Estate Planning"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "#pbc-green-bay",
+  "name": "Peterson, Berk & Cross, S.C. - Green Bay Office",
+  "parentOrganization": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "telephone": "+1-920-831-0300",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2071 Central Drive, Suite A100",
+    "addressLocality": "Green Bay",
+    "addressRegion": "WI",
+    "postalCode": "54311",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Green Bay"},
+    {"@type": "AdministrativeArea", "name": "Brown County, Wisconsin"},
+    {"@type": "AdministrativeArea", "name": "Northeast Wisconsin"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "#pbc-appleton",
+  "name": "Peterson, Berk & Cross, S.C. - Appleton Office",
+  "parentOrganization": {"@type": "LegalService", "name": "Peterson, Berk & Cross, S.C."},
+  "telephone": "+1-920-831-0300",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2400 S. Kensington Drive, Ste 100",
+    "addressLocality": "Appleton",
+    "addressRegion": "WI",
+    "postalCode": "54915",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Appleton"},
+    {"@type": "AdministrativeArea", "name": "Outagamie County, Wisconsin"},
+    {"@type": "AdministrativeArea", "name": "Fox Valley"}
+  ]
+}
+</script>
+
+</body>
+</html>
